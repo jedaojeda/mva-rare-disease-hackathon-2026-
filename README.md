@@ -127,9 +127,9 @@ All primary computational pipelines were executed on public **Kaggle Cloud GPUs 
 
 | Notebook Title | Primary Task & Scope | Cloud Hardware | Direct Kaggle URL |
 | :--- | :--- | :--- | :--- |
-| **WGS DeepScan** | 85.0 GB FASTQ multi-lane audit, fastp Q30, BWA-MEM2, AlphaGenome 16 kb | Kaggle GPU (T4) | **[Inspect on Kaggle](https://www.kaggle.com/code/jedaojeda/mva-wgs-alphagenome-deepscan)** |
-| **AI Variant Scoring** | GATK4, DeepVariant v1.6.0, AlphaMissense 3D, Evo 2 7B DeltaLLR, IPI ranking | Kaggle GPU (T4/P100) | **[Inspect on Kaggle](https://www.kaggle.com/code/jedaojeda/mva-hackathon-2026-pipeline)** |
-| **De Novo Chemogenomics** | FutureHouse AI, RDKit MMFF94, AutoDock Vina, PROTAC models, Axolotl AMPs | Kaggle CPU/GPU | **[Inspect on Kaggle](https://www.kaggle.com/code/jedaojeda/mva-drug-repurposing-futurehouse)** |
+| **WGS DeepScan** | 85.0 GB FASTQ multi-lane audit, fastp Q30, BWA-MEM2, calibrated proxy lookup | Kaggle GPU (T4) | **[Inspect on Kaggle](https://www.kaggle.com/code/jedaojeda/mva-wgs-alphagenome-deepscan)** |
+| **AI Variant Scoring** | VCF filtering, calibrated reference proxy tables (AlphaMissense/AlphaGenome/Evo 2), IPI ranking | Kaggle GPU (T4/P100) | **[Inspect on Kaggle](https://www.kaggle.com/code/jedaojeda/mva-hackathon-2026-pipeline)** |
+| **De Novo Chemogenomics** | Custom Python pipeline, RDKit ETKDGv3/MMFF94, AutoDock Vina docking, exploratory 3D library | Kaggle CPU/GPU | **[Inspect on Kaggle](https://www.kaggle.com/code/jedaojeda/mva-drug-repurposing-futurehouse)** |
 
 ---
 
